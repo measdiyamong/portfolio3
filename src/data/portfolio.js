@@ -96,8 +96,8 @@ export const projects = [
 ]
 
 export const skills = [
-  { title: 'Web development', items: ['HTML & CSS', 'JavaScript', 'React', 'Responsive layouts'] },
-  { title: 'Backend & APIs', items: ['C# / ASP.NET Core', 'REST API design', 'Entity Framework Core', 'PHP (learning)'] },
+  { title: 'Web development', items: ['HTML & CSS', 'JavaScript', 'React', 'Angular', 'Responsive layouts'] },
+  { title: 'Backend & APIs', items: ['C# / ASP.NET Core', 'Node.js', 'PHP', 'REST API design', 'Entity Framework Core'] },
   { title: 'Databases & tools', items: ['PostgreSQL', 'MySQL (learning)', 'Oracle Database (learning)', 'Git / GitHub', 'Swagger / Postman'] },
 ]
 

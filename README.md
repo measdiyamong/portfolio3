@@ -26,7 +26,7 @@ Use the project directory as the Vercel root, with `npm run build` as the build 
 
 Profile details, project descriptions, architecture, technologies, skills, experience and education live in `src/data/portfolio.js`. Project previews are built in `src/ProjectPreview.jsx` and styled in `src/styles.css`.
 
-PHP, MySQL, and Oracle Database are marked as currently learning. Update these skill labels as your experience grows.
+PHP is listed with backend skills without a learning label. MySQL and Oracle Database are marked as currently learning. Node.js is listed with backend skills, and Angular with web development.
 
 Project cards use representative Unsplash photos rather than screenshots of the applications. These are labeled as illustrative imagery; replace them with genuine project screenshots when available.
 

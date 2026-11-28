@@ -20,8 +20,7 @@
 @media(max-width:600px){.contact-bottom{justify-content:space-between;gap:12px}.contact-bottom a:first-child{width:100%}}
 
 /* Editorial portfolio layout */
-.ux-hero-visual{height:clamp(280px,38vw,460px)}
-.ux-hero-caption{position:absolute;inset:auto 20px 17px;display:flex;justify-content:space-between;color:#fff;text-shadow:0 1px 6px #0008;font:9px 'DM Mono',monospace;letter-spacing:.1em}
+.ux-hero-visual{height:auto;aspect-ratio:1876 / 838}
 .ux-work-section{padding-top:15px}
 .ux-project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5%;row-gap:70px}
 .ux-project-card{min-width:0}
@@ -164,8 +163,7 @@
   .approach-grid{gap:5%;grid-template-columns:.7fr 1.3fr}
 }
 @media(max-width:600px){
-  .ux-hero-visual{height:300px}
-  .ux-hero-caption{left:12px;right:12px;font-size:7px}
+  .ux-hero-visual{height:auto;aspect-ratio:1876 / 838}
   .ux-project-grid{grid-template-columns:1fr;row-gap:42px}
   .ux-project-card:nth-child(3){grid-column:auto;width:auto;margin-left:0}
   .preview-stage{height:300px}

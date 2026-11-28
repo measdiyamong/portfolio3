@@ -1,7 +1,7 @@
-import { useState } from 'react'
+import { useLayoutEffect, useState } from 'react'
 import { motion } from 'framer-motion'
 import { ArrowDown, ArrowUpRight, Asterisk, Instagram, Github, Menu, X } from 'lucide-react'
-import { Link, Route, Routes } from 'react-router-dom'
+import { Link, Route, Routes, useLocation } from 'react-router-dom'
 import { education, experience, profile, projects, skills } from './data/portfolio'
 import ProjectDetail from './ProjectDetail'
 import ProjectPreview from './ProjectPreview'
@@ -52,8 +52,7 @@ function Home() {
           <div className="hero-side-note">THOUGHTFUL<br />CODE & CRAFT <Asterisk size={17} /></div>
         </div>
         <div className="hero-visual ux-hero-visual">
-          <div className="hero-visual-image"><img src="/images/MeasDiyamong.JPG" alt="Portrait of Meas Diyamong" /></div>
-          <div className="ux-hero-caption"><span>MEAS DIYAMONG</span><span>WEB DEVELOPER · CAMBODIA</span></div>
+          <div className="hero-visual-image"><img src="/images/profile1.png" alt="Meas Diyamong portfolio banner with a monochrome portrait and software developer typography" /></div>
         </div>
       </section>
 
@@ -63,7 +62,7 @@ function Home() {
           <h2>Curious by nature.<br /><span>Building with purpose.</span></h2>
           <div className="intro-copy">
             <p>I'm an Information Technology student at SETEC Institute focusing on web development and building practical digital experiences.</p>
-            <p>I enjoy working across the stack—from responsive frontends to backend APIs and databases. My projects use technologies such as React, C#, and ASP.NET Core, and I'm currently learning PHP, MySQL, and Oracle Database.</p>
+            <p>I enjoy working across the stack—from responsive frontends to backend APIs and databases. My projects use technologies such as React, Node.js, C#, and ASP.NET Core, and I'm currently learning MySQL and Oracle Database.</p>
             <Link className="text-link" to="/about">A LITTLE MORE ABOUT ME <ArrowUpRight size={15} /></Link>
           </div>
         </div>
@@ -133,7 +132,7 @@ function AboutPage() {
         <p className="eyebrow">A LITTLE MORE ABOUT ME</p>
         <h1>Curious by nature.<br /><span>Building for the web.</span></h1>
         <p>I'm Meas Diyamong, an Information Technology student at SETEC Institute with a focus on web development and building practical digital experiences.</p>
-        <p>I enjoy bringing together frontend interfaces, backend APIs, and database-driven features. My projects have given me experience with React, C#, ASP.NET Core, Entity Framework Core, and PostgreSQL. I'm also learning PHP, MySQL, and Oracle Database to broaden my web development toolkit.</p>
+        <p>I enjoy bringing together frontend interfaces, backend APIs, and database-driven features. My projects have given me experience with React, Node.js, C#, ASP.NET Core, Entity Framework Core, and PostgreSQL. I'm also learning MySQL and Oracle Database to broaden my web development toolkit.</p>
         <p>My experience as a Content Creator at ZANDO strengthened my creative communication and attention to presentation. I enjoy learning new technologies, solving problems step by step, and turning ideas into working projects.</p>
         <a className="text-link" href={`mailto:${profile.email}`}>LET'S TALK <ArrowUpRight size={15} /></a>
       </div>
@@ -142,13 +141,19 @@ function AboutPage() {
     <section className="about-details">
       <div><span className="about-detail-label">BASED IN</span><p>Cambodia</p></div>
       <div><span className="about-detail-label">FOCUS</span><p>Web development · REST APIs · Database-driven applications</p></div>
-      <div><span className="about-detail-label">CURRENTLY LEARNING</span><p>PHP · MySQL · Oracle Database</p></div>
+      <div><span className="about-detail-label">CURRENTLY LEARNING</span><p>MySQL · Oracle Database</p></div>
     </section>
     <footer className="about-footer"><span>DESIGNED WITH INTENTION. BUILT WITH CURIOSITY.</span><Link to="/">BACK TO SELECTED WORK ↗</Link></footer>
   </main>
 }
 
 export default function App() {
+  const { pathname } = useLocation()
+
+  useLayoutEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
+  }, [pathname])
+
   return <Routes>
     <Route path="/about" element={<AboutPage />} />
     <Route path="/projects/:slug" element={<ProjectDetail />} />
