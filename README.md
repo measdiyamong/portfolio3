@@ -28,6 +28,8 @@ Profile details, project descriptions, architecture, technologies, skills, exper
 
 PHP, MySQL, and Oracle Database are marked as currently learning. Update these skill labels as your experience grows.
 
+Project cards use representative Unsplash photos rather than screenshots of the applications. These are labeled as illustrative imagery; replace them with genuine project screenshots when available.
+
 Verify contact details and all project claims before publishing.
 
 ## Stack

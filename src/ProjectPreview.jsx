@@ -2,7 +2,15 @@ import { ArrowDownRight, ArrowUpRight, Braces, Database, Globe2, Server } from '
 
 const icons = [Globe2, Server, Braces, Database]
 
-export default function ProjectPreview({ project }) {
+export default function ProjectPreview({ project, mode = 'architecture' }) {
+  if (mode === 'cover') {
+    return <div className={`project-image project-cover project-cover-${project.preview}`}>
+      <img src={project.image} alt={`Illustrative photo for ${project.title}, not a screenshot of the project`} loading="lazy" />
+      <span className="image-index">{project.number} / 03</span>
+      <span className="image-caption">REPRESENTATIVE IMAGE · NOT AN APP SCREEN</span>
+    </div>
+  }
+
   return <div className={`preview-stage dev-preview dev-preview-${project.preview}`} aria-hidden="true">
     <div className="dev-window">
       <div className="dev-window-bar">

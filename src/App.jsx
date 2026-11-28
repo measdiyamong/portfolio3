@@ -25,7 +25,7 @@ function Header() {
 function ProjectCard({ project, index }) {
   return <motion.article className={`ux-project-card ux-project-${project.preview}`} variants={fadeUp}>
     <Link to={`/projects/${project.slug}`} className="ux-preview-link" aria-label={`Explore ${project.title} project details`}>
-      <ProjectPreview project={project} />
+      <ProjectPreview project={project} mode="cover" />
       <span className="preview-open"><ArrowUpRight size={20} /></span>
     </Link>
     <div className="project-meta"><span>{project.category}</span><span>{project.number} / 03</span></div>
